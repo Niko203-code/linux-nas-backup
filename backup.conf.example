@@ -1,0 +1,7 @@
+# Copy this file to backup.conf and fill in your NAS details.
+NAS_HOST='192.0.2.10'
+NAS_USER='backupuser'
+NAS_PATH='/volume1/backups'
+LOCAL_PATH="$HOME/Documents"
+# Set to yes only after reviewing a dry run.
+DELETE_EXTRA='no'
